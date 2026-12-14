@@ -1,0 +1,23 @@
+Fitter Status : Successful - Mon Dec 07 19:45:17 2026
+Quartus Prime Version : 20.1.0 Build 711 06/05/2020 SJ Lite Edition
+Revision Name : reference
+Top-level Entity Name : fir4rca_u
+Family : Cyclone V
+Device : 5CSEMA5F31C6
+Timing Models : Final
+Logic utilization (in ALMs) : 173 / 32,070 ( < 1 % )
+Total registers : 82
+Total pins : 1 / 457 ( < 1 % )
+Total virtual pins : 35
+Total block memory bits : 0 / 4,065,280 ( 0 % )
+Total RAM Blocks : 0 / 397 ( 0 % )
+Total DSP Blocks : 0 / 87 ( 0 % )
+Total HSSI RX PCSs : 0
+Total HSSI PMA RX Deserializers : 0
+Total HSSI TX PCSs : 0
+Total HSSI PMA TX Serializers : 0
+Total PLLs : 0 / 6 ( 0 % )
+Total DLLs : 0 / 4 ( 0 % )
+; ALMs needed [=A-B+C]                                        ; 173                ;       ;
+; Total LABs:  partially or completely used                   ; 22 / 3,207         ; < 1 % ;
+; Combinational ALUT usage for logic                          ; 308                ;       ;

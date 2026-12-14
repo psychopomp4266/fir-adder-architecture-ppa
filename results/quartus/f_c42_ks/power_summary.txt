@@ -1,0 +1,12 @@
+Power Analyzer Status : Successful - Mon Dec 07 19:47:00 2026
+Quartus Prime Version : 20.1.0 Build 711 06/05/2020 SJ Lite Edition
+Revision Name : f_c42_ks
+Top-level Entity Name : fir4rca_u
+Family : Cyclone V
+Device : 5CSEMA5F31C6
+Power Models : Final
+Total Thermal Power Dissipation : 449.24 mW
+Core Dynamic Thermal Power Dissipation : 16.73 mW
+Core Static Thermal Power Dissipation : 417.11 mW
+I/O Thermal Power Dissipation : 15.40 mW
+Power Estimation Confidence : Low: user provided insufficient toggle rate data

@@ -1,0 +1,33 @@
+# Quartus build output
+db/
+incremental_db/
+output_files/
+qdb/
+greybox_tmp/
+*.qws
+*.qpf
+*.qsf
+*.done
+*.smsg
+*.summary
+*.jdi
+*.sld
+*.pin
+*.pof
+*.sof
+
+# ModelSim
+work/
+transcript
+*.wlf
+vsim.wlf
+*.vcd
+modelsim.ini
+
+# OS / editor
+.DS_Store
+Thumbs.db
+~$*
+.vscode/
+sim/sim.log
+quartus/build/
